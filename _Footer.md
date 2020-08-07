@@ -1,1 +1,1 @@
-This is the **ideas** wiki for [The JC](https://github.com/The-J-C/)
+This is the **ideas** wiki for [The JC](https://github.com/The-J-C/), if there is any parts that are outdated, you can submit an issue about that [here](https://github.com/The-J-C/ideas/issues/new)
