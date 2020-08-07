@@ -7,4 +7,5 @@ These are ideas that have been commented, but we haven't planed to do anything w
 These are ideas we have planned, but have not started yet.
 ### [Working on](https://github.com/The-J-C/ideas/wiki/Working-on)
 These are ideas we have approved as good, and are currently working on
-
+### [Finished](https://github.com/The-J-C/ideas/wiki/Finished-ideas)
+These are ideas we have approved as good, and have finished working on
